@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "interview/f.md",
+                "file": "interview/FarAlpha.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "f"
+              "title": "FarAlpha"
             }
           }
         ],
@@ -98,7 +98,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "e53e5e1d4a1cb4c0",
@@ -218,7 +219,7 @@
   "active": "b2814ab23baa3c97",
   "lastOpenFiles": [
     "Pasted image 20261121223323.png",
-    "interview/f.md",
+    "interview/FarAlpha.md",
     "sql/SQL_Revision.md",
     "interview",
     "python/Python_MODULE1.md",
