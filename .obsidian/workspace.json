@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "interview/RELEVANT COURSEWORK.md",
+                "file": "interview/ML FUNDAMENTALS QUICKS.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "RELEVANT COURSEWORK"
+              "title": "ML FUNDAMENTALS QUICKS"
             }
           }
         ],
@@ -215,13 +215,16 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "b2814ab23baa3c97",
+  "active": "cda56fa2f9f92f3a",
   "lastOpenFiles": [
+    "interview/DEVOPS QUICKS.md",
+    "interview/AWS QUICKS.md",
+    "interview/PYTHON QUICKS.md",
+    "interview/RELEVANT COURSEWORK.md",
     "ML FUNDAMENTALS QUICKS.md",
     "interview/ML FUNDAMENTALS QUICKS.md",
     "interview/SQL QUICKS.md",
     "SQL QUICKS.md",
-    "interview/RELEVANT COURSEWORK.md",
     "Pasted image 20261121223323.png",
     "sql/SQL_Revision.md",
     "interview",
@@ -252,10 +255,7 @@
     "2026-10-19.md",
     "Untitled.canvas",
     "Welcome.md",
-    "sql/joins-and-subqueries.md",
-    "domains/domain1-cloud-concepts.md",
     "aws",
-    "python/decorators.md",
     "domains",
     "daily",
     "projects",
