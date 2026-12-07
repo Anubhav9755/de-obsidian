@@ -316,7 +316,7 @@ Without a virtual destructor, deleting through the base pointer causes undefined
 
 **Example:**
 
-```P
+```
 // Overloading
 void add(int a, int b);
 void add(int a, int b, int c);
@@ -336,9 +336,7 @@ public:
 ### **12. Compile-time vs Runtime Polymorphism?**
 
 - **Compile-time:** Function overloading and operator overloading; the compiler decides which function to call.
-    
 - **Runtime:** Function overriding using virtual functions; the actual object type determines which function executes.
-    
 
 **Example:** Calling overloaded `add()` is compile-time polymorphism, while calling virtual `show()` through a base pointer is runtime polymorphism.
 
@@ -386,9 +384,7 @@ The derived class must implement the pure virtual function to become concrete.
 ### **15. Abstract Class vs Interface?**
 
 - **Abstract Class:** Can contain data members, constructors, implemented functions and pure virtual functions.
-    
 - **Interface:** Defines a contract of operations that derived classes must implement. C++ does not have a separate interface keyword; it can be represented using a pure abstract class.
-    
 
 **Example:** A `Shape` abstract class can define `draw()` as a pure virtual function.
 
@@ -397,11 +393,8 @@ The derived class must implement the pure virtual function to become concrete.
 Access specifiers control the visibility of class members.
 
 - **Public:** Accessible from anywhere through an object.
-    
 - **Private:** Accessible only inside the class and its friends.
-    
 - **Protected:** Accessible inside the class, its friends and derived classes.
-    
 
 ### **17. struct vs class in C++?**
 
@@ -410,9 +403,7 @@ Both can contain data members, functions and constructors.
 The main difference is their default access:
 
 - `struct`: Members are public by default.
-    
 - `class`: Members are private by default.
-    
 
 Default inheritance is also public for `struct` and private for `class`.
 
@@ -474,9 +465,7 @@ void show(Demo d) {
 ### **21. Shallow Copy vs Deep Copy?**
 
 - **Shallow Copy:** Copies member values, including pointer addresses. Both objects may point to the same memory.
-    
 - **Deep Copy:** Creates separate memory and copies the actual data.
-    
 
 **Example:** If two objects share the same dynamically allocated array after copying, it is shallow copying. If each gets its own array with copied values, it is deep copying.
 
@@ -495,15 +484,10 @@ The **Rule of Three** states that if a class requires a custom destructor, copy 
 ### **23. What are the Types of Inheritance?**
 
 1. **Single:** One child inherits from one parent.
-    
 2. **Multiple:** One child inherits from multiple parents.
-    
 3. **Multilevel:** A class inherits from a derived class.
-    
 4. **Hierarchical:** Multiple child classes inherit from one parent.
-    
 5. **Hybrid:** Combination of two or more inheritance types.
-    
 
 ### **24. What is the Diamond Problem?**
 
@@ -520,23 +504,15 @@ class D : public B, public C {};
 
 Virtual inheritance ensures that `D` contains only one shared copy of `A`.
 
-[Multiple Inheritance in C++ - Scaler Topics](https://images.openai.com/static-rsc-4/JwchTs5BNamdrDKLWnGrnh7Uf8VJvOGpWiuRc1Vf0GPu0YS5nyF0OzPPQVfy7iJNx2aQT0Bd8VCcHC8QnC2XCquk1TWZ9PEzcVg6Xbi9f34iwo9inWpYajhSCXpQIj3gBWf-6aJ0doALAyj0ysme6NolXYJ3sLiJPa9VkSX5LzA?purpose=inline)
-
-[scaler.com](https://www.scaler.com/topics/cpp/multiple-inheritance-in-cpp/?utm_source=chatgpt.com)
-
 ### **25. Composition vs Inheritance?**
 
 - **Inheritance:** Represents an "IS-A" relationship. A child class inherits from a parent.
-    
 - **Composition:** Represents a "HAS-A" relationship. A class contains an object of another class.
-    
 
 **Example:**
 
 - Car IS-A Vehicle → Inheritance.
-    
 - Car HAS-A Engine → Composition.
-    
 
 Composition is often preferred because it provides more flexibility and reduces tight coupling.
 
@@ -564,13 +540,9 @@ Now `obj1 + obj2` can add two Number objects.
 ### **27.** `new/delete` **vs** `malloc/free`**?**
 
 - **new:** Allocates memory and calls the constructor.
-    
 - **delete:** Calls the destructor and releases memory.
-    
 - **malloc():** Allocates raw memory without calling constructors.
-    
 - **free():** Releases memory without calling destructors.
-    
 
 **Example:**
 
@@ -587,30 +559,20 @@ free(q);
 SOLID represents five principles of object-oriented design:
 
 1. **S – Single Responsibility:** A class should have one reason to change.
-    
 2. **O – Open/Closed:** Open for extension, closed for modification.
-    
 3. **L – Liskov Substitution:** Derived classes should be usable wherever base classes are expected.
-    
 4. **I – Interface Segregation:** Prefer smaller, specific interfaces over large ones.
-    
 5. **D – Dependency Inversion:** Depend on abstractions rather than concrete implementations.
-    
 
 **Example:** Instead of one class handling employee data, reports and emails, separate these responsibilities into different classes.
 
 ### **29. OOP in Python:** `__init__`**,** `self`**,** `@property`**, MRO and Duck Typing?**
 
 - `__init__`**:** Initialises an object's attributes when it is created.
-    
 - `self`**:** Refers to the current object instance.
-    
 - `@property`**:** Allows a method to be accessed like an attribute.
-    
 - **MRO:** Method Resolution Order determines the order in which Python searches classes for methods during inheritance.
-    
 - **Duck Typing:** An object's behaviour matters more than its actual type.
-    
 
 **Example:**
 
@@ -627,9 +589,7 @@ Singleton is a design pattern that ensures a class has only one instance and pro
 **When to avoid it:**
 
 - When it creates unnecessary global state.
-    
 - When it makes unit testing difficult.
-    
 - When it introduces hidden dependencies between classes.
 
 # OS
