@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "interview/Relevant Coursework.md",
+                "file": "interview/RELEVANT COURSEWORK.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Relevant Coursework"
+              "title": "RELEVANT COURSEWORK"
             }
           }
         ],
@@ -215,49 +215,13 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "floating": {
-    "id": "bc15b3eb0c095e74",
-    "type": "floating",
-    "children": [
-      {
-        "id": "cf1ce77327129378",
-        "type": "window",
-        "children": [
-          {
-            "id": "6cfd069debef1171",
-            "type": "tabs",
-            "children": [
-              {
-                "id": "3633424c8ea78f5a",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "SQL QUICKS.md",
-                    "mode": "source",
-                    "source": false
-                  },
-                  "icon": "lucide-file",
-                  "title": "SQL QUICKS"
-                }
-              }
-            ]
-          }
-        ],
-        "direction": "vertical",
-        "x": 1173,
-        "y": 27,
-        "width": 600,
-        "height": 860,
-        "maximize": false,
-        "zoom": 0
-      }
-    ]
-  },
-  "active": "3633424c8ea78f5a",
+  "active": "b2814ab23baa3c97",
   "lastOpenFiles": [
-    "interview/Relevant Coursework.md",
+    "ML FUNDAMENTALS QUICKS.md",
+    "interview/ML FUNDAMENTALS QUICKS.md",
+    "interview/SQL QUICKS.md",
     "SQL QUICKS.md",
+    "interview/RELEVANT COURSEWORK.md",
     "Pasted image 20261121223323.png",
     "sql/SQL_Revision.md",
     "interview",
