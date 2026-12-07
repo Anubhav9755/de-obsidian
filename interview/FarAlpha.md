@@ -1,1 +1,0 @@
-FarAlpha Technologies is a small AI production engineering firm. It takes AI pilots and vibe-coded apps that work as demos and makes them run reliably in production. 
