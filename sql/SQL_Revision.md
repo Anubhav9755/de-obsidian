@@ -23,7 +23,7 @@ INSERT INTO employees VALUES
 (7,  'Vikram', 'Sales',       'Delhi',     54000, '2023-03-12'),
 (8,  'Anaya',  'HR',          'Mumbai',    50000, '2022-05-30'),
 (9,  'Neha',   'Marketing',   'Bengaluru', 58000, '2023-08-01'),
-(10, 'Arjun',  'Sales',       'Pune',      47000, '2020-03-25');
+(10, 'Arjun',  'Sales',       'Pune',      47000, '2020-03-25'),
 (11, 'Sara',   'Marketing',    NULL,       55000, '2023-09-10'),
 (12, 'Dev',    'HR',          'Delhi',     NULL,  '2023-10-05');
 ```
@@ -879,6 +879,8 @@ SELECT name, hire_date
 	ELSE 'Junior' 
 	END AS experience
 FROM employees;
+
+RESULT - 4 Senior: Aarav, Rohan, Kabir, Arjun; 8 Junior
 ```
 
 **Question 68.** For each city, show the total number of employees and how many of them work in Engineering.
@@ -890,3 +892,7 @@ SELECT city
 FROM employees
 GROUP BY city;
 ```
+
+The results are Pune 4 and 2, Delhi 3 and 0, Bengaluru 2 and 1, Mumbai 2 and 0, and NULL 1 and 0. Why not `WHERE department = 'Engineering'`? It would delete the non-Engineering rows, so you'd lose the totals. Conditional aggregation keeps every row and counts only some of them.
+
+
