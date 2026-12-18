@@ -870,4 +870,19 @@ GROUP BY department;
 
 This pattern ("count or sum only the rows that meet a condition, without losing the other rows") is called **conditional aggregation**, and it's one of the most common interview patterns.
 
+**Question 67.** Show each employee's name, hire date and a column called `experience`: 'Senior' if hired before 2022-01-01, otherwise 'Junior'.
 
+```sql
+SELECT name, hire_date
+	CASE 
+	WHEN hire_date < 2022-01-01 THEN 'Senior'
+	ELSE 'Junior' 
+	END AS experience
+FROM employees;
+```
+
+**Question 68.** For each city, show the total number of employees and how many of them work in Engineering.
+
+```sql
+SELECT 
+```
