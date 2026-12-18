@@ -929,3 +929,35 @@ INSERT INTO orders VALUES
 (105, 3, '2024-03-28', 4000),
 (106, 3, '2024-04-02', 900);
 ```
+
+**Syntax**
+
+```sql
+SELECT columns
+FROM table_a
+INNER JOIN table_b
+    ON table_a.key = table_b.key;
+```
+
+`INNER JOIN` keeps only the rows where the `ON` condition matches in **both** tables. Rows without a match on either side disappear.
+
+**Question: 69** Show each order's customer name and amount.
+
+```sql
+SELECT c.name,o.amount
+FROM customers c
+INNER JOIN orders o
+	ON c.customer_id = o.customer_id;
+```
+
+Result: Aarav 2500, Aarav 1800, Diya 3200, Rohan 1500, Rohan 4000, Rohan 900. **6 rows.** Aarav appears twice because he has two orders (his one customer row matches two order rows). Meera and Kabir are missing, since they have no orders and an inner join drops unmatched rows.
+
+**Question: 70** Show the customer name, order date and amount for orders above 2000.
+
+```sql
+SELECT c.name, o.order_id, o.amount
+FROM customers c 
+INNER JOIN orders o
+	ON c.customer_id = o.customer_id
+WHERE o.amount > 2000;
+```
