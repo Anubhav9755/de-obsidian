@@ -838,7 +838,7 @@ Two rules:
 - Order matters. The first true WHEN wins, and the rest are ignored.
 - Without an ELSE, rows that match nothing get NULL.
 
-Question 65: Show each employee’s name, salary and a salary band: High (80000 or more), Medium (55000 up to 80000), Low (below 55000), and Unknown if the salary is missing.
+**Question 65:** Show each employee’s name, salary and a salary band: High (80000 or more), Medium (55000 up to 80000), Low (below 55000), and Unknown if the salary is missing.
 
 ```SQL
 SELECT name, salary
@@ -864,9 +864,9 @@ SELECT department,
 	SUM(CASE WHEN salary >= 60000 THEN 1 ELSE 0 END) AS high_earner
 FROM employees
 GROUP BY department;
-``
 ```
-	
+
+
 
 
 

@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "interview/ML FUNDAMENTALS QUICKS.md",
+                "file": "sql/SQL_Revision.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "ML FUNDAMENTALS QUICKS"
+              "title": "SQL_Revision"
             }
           }
         ],
@@ -98,7 +98,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "e53e5e1d4a1cb4c0",
@@ -215,25 +216,25 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "cda56fa2f9f92f3a",
+  "active": "b2814ab23baa3c97",
   "lastOpenFiles": [
+    "sql/SQL_Notes.md",
+    "sql/SQL_Revision.md",
+    "interview/ML FUNDAMENTALS QUICKS.md",
     "interview/DEVOPS QUICKS.md",
     "interview/AWS QUICKS.md",
     "interview/PYTHON QUICKS.md",
     "interview/RELEVANT COURSEWORK.md",
     "ML FUNDAMENTALS QUICKS.md",
-    "interview/ML FUNDAMENTALS QUICKS.md",
     "interview/SQL QUICKS.md",
     "SQL QUICKS.md",
     "Pasted image 20261121223323.png",
-    "sql/SQL_Revision.md",
     "interview",
     "python/Python_MODULE1.md",
     "conflict-files-obsidian-git.md",
     "README.md",
     "resources/Pasted image 20261115215250.png",
     "resources/Pasted image 20261115215258.png",
-    "sql/SQL_Notes.md",
     "projects/project-log-template.md",
     "resources/Pasted image 20261027220239.png",
     "aws/AWS_NOTES_complete.md",
