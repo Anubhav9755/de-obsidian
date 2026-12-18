@@ -884,5 +884,9 @@ FROM employees;
 **Question 68.** For each city, show the total number of employees and how many of them work in Engineering.
 
 ```sql
-SELECT 
+SELECT city
+	COUNT(*) AS total_emp
+	SUM(CASE WHEN department = 'Engineering'THEN 1 ELSE 0) AS total_eng
+FROM employees
+GROUP BY city;
 ```
