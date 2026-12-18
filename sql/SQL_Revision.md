@@ -866,7 +866,8 @@ FROM employees
 GROUP BY department;
 ```
 
+**Expected:** 4 rows: Engineering 3 and 3, Sales 4 and 1, HR 3 and 0, Marketing 2 and 0. Dev's NULL salary falls to `ELSE 0`.
 
-
+This pattern ("count or sum only the rows that meet a condition, without losing the other rows") is called **conditional aggregation**, and it's one of the most common interview patterns.
 
 
