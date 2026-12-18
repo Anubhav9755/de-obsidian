@@ -895,4 +895,37 @@ GROUP BY city;
 
 The results are Pune 4 and 2, Delhi 3 and 0, Bengaluru 2 and 1, Mumbai 2 and 0, and NULL 1 and 0. Why not `WHERE department = 'Engineering'`? It would delete the non-Engineering rows, so you'd lose the totals. Conditional aggregation keeps every row and counts only some of them.
 
+---
+## Lesson 13: Combining two tables (`INNER JOIN`)
 
+So far every question used one table. Real databases split data across tables to avoid repeating it. Customer details live in one table, and their orders live in another. A **join** combines them by matching a column they share (usually an ID).
+
+```SQL
+CREATE TABLE customers (
+    customer_id INT PRIMARY KEY,
+    name        VARCHAR(50),
+    city        VARCHAR(30)
+);
+
+CREATE TABLE orders (
+    order_id    INT PRIMARY KEY,
+    customer_id INT,
+    order_date  DATE,
+    amount      INT
+);
+
+INSERT INTO customers VALUES
+(1, 'Aarav', 'Pune'),
+(2, 'Diya',  'Delhi'),
+(3, 'Rohan', 'Mumbai'),
+(4, 'Meera', 'Pune'),
+(5, 'Kabir', 'Bengaluru');
+
+INSERT INTO orders VALUES
+(101, 1, '2024-01-05', 2500),
+(102, 1, '2024-02-10', 1800),
+(103, 2, '2024-01-20', 3200),
+(104, 3, '2024-03-15', 1500),
+(105, 3, '2024-03-28', 4000),
+(106, 3, '2024-04-02', 900);
+```
